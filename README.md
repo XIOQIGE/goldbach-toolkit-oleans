@@ -9,7 +9,7 @@ compiled with the `goldbach-proofs` pinned environment so they can be imported d
 
 | bundle | sha256 |
 |---|---|
-| `goldbach-toolkit-oleans-2026-12-19.tar.gz` | `a2d766a08e4267257bcc5ee4f962714c74b92543ff8fe9e7bf66691c348ae698` |
+| `goldbach-toolkit-oleans-2026-12-19.tar.gz` | `3122366f390439d81e2f2b610f7c8cfaca6171ca99bcfd2a1c138ac2edf9c6a7` |
 
 Modules:
 
